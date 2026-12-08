@@ -282,7 +282,7 @@
 }
 
 .pdf-page-two {
-  padding-top: 12mm;
+  padding-top: 9mm;
 }
 
 .pdf-page-two-grid {
@@ -324,7 +324,7 @@
 
 .pdf-awards-block,
 .pdf-languages-block {
-  margin-top: 5mm;
+  margin-top: 3.8mm;
 }
 
 .pdf-compact-group + .pdf-compact-group {
@@ -362,7 +362,7 @@
 }
 
 .pdf-publications {
-  margin-top: 6mm;
+  margin-top: 4mm;
 }
 
 .pdf-publications ol {

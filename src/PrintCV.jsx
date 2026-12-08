@@ -2,6 +2,16 @@ import { useEffect } from "react";
 import { ArrowLeft, Printer } from "lucide-react";
 import "./print.css";
 
+const TEACHING_KEYS = ["teaching"];
+const OUTREACH_KEYS = ["outreach"];
+
+const AWARD_LABELS = {
+  teaching: "Teaching & supervision",
+  outreach: "Talks & outreach",
+  poster: "Poster awards",
+  extracurricular: "Leadership & activities",
+};
+
 const SKILL_LABELS = {
   prog_data: "Programming & data",
   soft_eng: "Software engineering",
@@ -151,17 +161,35 @@ export default function PrintCV({ data }) {
               </section>
 
               <section className="pdf-awards-block">
-                <SectionTitle>Awards & activities</SectionTitle>
-                {Object.entries(data.awards).map(([key, items]) => (
-                  <div className="pdf-compact-group" key={key}>
-                    <h3>{key === "poster" ? "Conferences & posters" : "Leadership & activities"}</h3>
-                    <ul>
-                      {items.map((item, index) => (
-                        <li key={index}>{printText(item)}</li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
+                <SectionTitle>Teaching & supervision</SectionTitle>
+                {Object.entries(data.awards)
+                  .filter(([key]) => TEACHING_KEYS.includes(key))
+                  .map(([key, items]) => (
+                    <div className="pdf-compact-group" key={key}>
+                      {/* section title already names it */}
+                      <ul>
+                        {items.map((item, index) => (
+                          <li key={index}>{printText(item)}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+              </section>
+
+              <section className="pdf-awards-block">
+                <SectionTitle>Talks & outreach</SectionTitle>
+                {Object.entries(data.awards)
+                  .filter(([key]) => OUTREACH_KEYS.includes(key))
+                  .map(([key, items]) => (
+                    <div className="pdf-compact-group" key={key}>
+                      {/* section title already names it */}
+                      <ul>
+                        {items.map((item, index) => (
+                          <li key={index}>{printText(item)}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
               </section>
             </div>
 
@@ -189,6 +217,23 @@ export default function PrintCV({ data }) {
                   ))}
                 </dl>
               </section>
+
+              <section className="pdf-awards-block">
+                <SectionTitle>Awards & activities</SectionTitle>
+                {Object.entries(data.awards)
+                  .filter(([key]) => !TEACHING_KEYS.includes(key) && !OUTREACH_KEYS.includes(key))
+                  .map(([key, items]) => (
+                    <div className="pdf-compact-group" key={key}>
+                      <h3>{AWARD_LABELS[key] || key}</h3>
+                      <ul>
+                        {items.map((item, index) => (
+                          <li key={index}>{printText(item)}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+              </section>
+
             </div>
           </div>
 
@@ -196,7 +241,7 @@ export default function PrintCV({ data }) {
             <SectionTitle>Selected publications & patents</SectionTitle>
             <ol>
               {data.publications.map((publication, index) => (
-                <li key={index} dangerouslySetInnerHTML={{ __html: printText(publication) }} />
+                <li key={index} dangerouslySetInnerHTML={{ __html: printText(publication).replace(/\s*<a [^>]*>doi:[^<]*<\/a>/, "") }} />
               ))}
             </ol>
           </section>

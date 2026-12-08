@@ -2,7 +2,7 @@ export const NAV_ITEMS = [
   { id: "profile", label: "Profile" },
   { id: "experience", label: "Experience" },
   { id: "education", label: "Education" },
-  { id: "awards", label: "Awards" },
+  { id: "awards", label: "Teaching" },
   { id: "skills", label: "Skills" },
   { id: "publications", label: "Publications" },
   { id: "contact", label: "Contact" },

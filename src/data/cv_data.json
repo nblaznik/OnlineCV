@@ -1,6 +1,6 @@
 {
   "name": "Nejc Blaznik",
-  "headline": "Experimental physicist working across quantum systems, imaging, and scientific software.",
+  "headline": "Experimental physicist working across trapped ions, cold atoms, imaging, and scientific software.",
   "contact": {
     "email": "blaznik.nejc@gmail.com",
     "phone": [
@@ -30,7 +30,7 @@
       }
     ]
   },
-  "profile": "Experimental physicist with a strong background in <b>quantum mechanics,  optics</b> and <b>data-driven imaging</b>. Strong blend of <b>laboratory expertise, software engineering</b> and <b>data analysis</b>. Built new imaging methods, custom reconstruction pipelines and robust analysis tools for complex experiments. Interested in problems where physics, computation and instrumentation meet.",
+  "profile": "Experimental physicist who builds quantum experiments end to end: <b>lasers, optics, electronics</b> and the <b>control and data software</b> that runs them. PhD on spin-resolved holography of ultracold sodium gases (Utrecht); now building a trapped <b>⁸⁸Sr⁺ ion</b> apparatus at AtomQL, on the way to single neutral atoms in optical tweezers. Also interested in practical uses of <b>LLMs in the lab</b>, with safety limits and answers that cite their sources, and in bringing quantum technology to the public.",
   "education": [
     {
       "title": "Utrecht University | PhD in Experimental Physics",
@@ -74,8 +74,17 @@
       "role": "AtomQL",
       "years": "May 2026–present",
       "points": [
-        "Part of the apparatus build team, working on laser systems and optical setups for trapped Sr⁺ ions, with the goal of neutralising them in optical tweezers.",
-        "Redesigned the lab’s data management and analysis workflows, and created clear, consistent visualisations."
+        "Member of the apparatus build and experiment team for a trapped ⁸⁸Sr⁺ ion experiment: laser, optical, vacuum, RF and detection systems.",
+        "Designed and implemented the lab's new experiment-control system.",
+        "Redesigned and implemented the lab's data management and analysis workflows.",
+        "Created <b>qutrip</b>, an automated Slovenian news site on quantum technology for AtomQL (launching soon)."
+      ]
+    },
+    {
+      "role": "Male sive celice, RTV Slovenija",
+      "years": "2026–present",
+      "points": [
+        "Question author for the RTV Slovenija quiz show for primary-school pupils."
       ]
     },
     {
@@ -131,6 +140,20 @@
     }
   ],
   "awards": {
+    "teaching": [
+      "Supervised 7 MSc and 2 BSc students (2021–2025).",
+      "Teaching assistant, MSc courses at Utrecht University: Experimental Quantum Physics (2021), Quantum Optics (2022–2024), Photon Physics (2025).",
+      "Teaching assistant, BSc courses at University College Utrecht: Waves and Optics (2022–2024), Statistical Mechanics and Foundations of Quantum Mechanics (2021–2023), Introduction to Wave Phenomena in Nature (2025), Quantum Topics (2022–2024).",
+      "Guest lecturer, Quantum Topics, University College Utrecht (2024): quantum gases, Bose–Einstein condensation and space-time crystals."
+    ],
+    "outreach": [
+      "Created qutrip, AtomQL's Slovenian news site on quantum technology (2026, launching soon).",
+      "Talk at the 2nd Slovenian Forum on Quantum Computing, Novo mesto (2026).",
+      "Invited talk at the Debye Cold Atom Symposium: “Twenty-two years of Bose-Einstein condensation in Utrecht” (2026).",
+      "Invited Debye Lunch Lecture (2026).",
+      "Lectures and lab tours for the U-Talent Einstein masterclass, Utrecht University (2024–2025).",
+      "Talk at the Greenhorn Conference, Innsbruck (2021)."
+    ],
     "poster": [
       "Utrecht University Open Day (2021)",
       "AMO Conference (2022, 2023)",
@@ -159,10 +182,17 @@
       "Arduino / ESP8266 control",
       "Git/GitHub, SQL",
       "HTML, CSS, JS",
-      "React, Vite, Tailwind, Framer Motion"
+      "React, Vite, Tailwind, Framer Motion",
+      "ARTIQ / Sinara experiment control",
+      "FastAPI, SQLite, htmx",
+      "LLM pipelines and AI-assisted workflows"
     ],
     "experimental": [
-      "Digital Holography",
+      "Trapped ions: laser and sideband cooling, micromotion compensation",
+      "Optical tweezers",
+      "Laser systems and optical setups",
+      "Bose-Einstein condensates",
+      "Digital holography",
       "Numerical phase reconstruction",
       "Optics and imaging",
       "RF control, magnetic trapping, noise diagnostics",
@@ -190,8 +220,7 @@
     "<b>Blaznik, N.</b>, van Oosten, D. and van der Straten, P. (2025). Polarization-sensitive imaging in magnetic environments. <i>SciPost Phys. Core</i> <b>8</b>, 076. <a href='https://doi.org/10.21468/SciPostPhysCore.8.4.076' target='_blank' rel='noopener noreferrer'>doi:10.21468/SciPostPhysCore.8.4.076</a>",
     "<b>Blaznik, N.</b>, van Oosten, D. and van der Straten, P. (2026). Coherent Spin Control and Zeeman-State Reconstruction in a Spin-1 Sodium Gas (in preparation).",
     "<b>Blaznik, N.</b>, van Oosten, D. and van der Straten, P. (2026). Investigating Spin Diffusion in Spinor Bose Gases (in preparation).",
-    "<b>Blaznik, N.</b>, Mosk, A.P. (2026). Background correction method for noise reduction in holography (patent submitted).",
-    "De Jong, D., Waardenburg, D., <b>Blaznik, N.</b>, Han, L., Malinowski, F., Prosko, C., Van Veen, J., Krogstrup, P., Kouwenhoven, L. P. and Pfaff, W. (2020). Dispersive sensing of electron tunneling between quantum dots in proximitized InAs nanowires. In APS March Meeting",
-    "<b>Blaznik, N.</b> (2020) Investigating Quasiparticle Poisoning in Floating Hybrid Double Dot Devices Using Gate-Based Sensing, Master's thesis"
+    "<b>Blaznik, N.</b>, Mosk, A.P. (2026). Background correction method for noise reduction in holography (in preparation).",
+    "De Jong, D., Waardenburg, D., <b>Blaznik, N.</b>, Han, L., Malinowski, F., Prosko, C., Van Veen, J., Krogstrup, P., Kouwenhoven, L. P. and Pfaff, W. (2020). Dispersive sensing of electron tunneling between quantum dots in proximitized InAs nanowires. In APS March Meeting"
   ]
 }

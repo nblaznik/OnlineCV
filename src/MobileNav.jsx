@@ -1,10 +1,10 @@
 import {
-  Award,
   BookOpenText,
   BriefcaseBusiness,
   GraduationCap,
   House,
   Mail,
+  Presentation,
   UserRound,
   Wrench,
 } from "lucide-react";
@@ -14,7 +14,7 @@ const ICONS = {
   profile: UserRound,
   experience: BriefcaseBusiness,
   education: GraduationCap,
-  awards: Award,
+  awards: Presentation,
   skills: Wrench,
   publications: BookOpenText,
   contact: Mail,
@@ -22,6 +22,7 @@ const ICONS = {
 
 const SHORT_LABELS = {
   experience: "Work",
+  awards: "Teach",
   education: "Edu",
   publications: "Papers",
   contact: "Mail",

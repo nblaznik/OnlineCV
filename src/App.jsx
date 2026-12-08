@@ -407,7 +407,7 @@ export default function App() {
                 <aside className="rounded-3xl border border-[#0c302e]/12 bg-[#0c302e]/[0.055] p-6 sm:p-7">
                   <p className="text-[0.65rem] font-semibold uppercase tracking-[0.2em] text-[#8a5725]">Focus</p>
                   <ul className="mt-5 space-y-4 text-sm font-medium text-[#244740]">
-                    {["Quantum systems", "Imaging & reconstruction", "Scientific software"].map((item) => (
+                    {["Trapped ions & cold atoms", "Imaging & reconstruction", "Control & data software", "LLMs in the lab"].map((item) => (
                       <li key={item} className="flex items-center gap-3">
                         <span aria-hidden="true" className="size-1.5 rotate-45 bg-[#a7692e]" />
                         {item}
@@ -426,14 +426,16 @@ export default function App() {
             <div className="w-full max-w-3xl">
               <SectionHeading
                 number="04"
-                eyebrow="Recognition"
-                title="Awards and activities."
+                eyebrow="Teaching & outreach"
+                title="Teaching, outreach and recognition."
               />
               <div className="grid gap-4 md:grid-cols-2">
                 {[
+                  ["Teaching & supervision", cv.awards.teaching],
+                  ["Talks & outreach", cv.awards.outreach],
                   ["Poster awards", cv.awards.poster],
                   ["Activities & distinctions", cv.awards.extracurricular],
-                ].map(([title, items], groupIndex) => (
+                ].filter(([, items]) => items?.length).map(([title, items], groupIndex) => (
                   <article key={title} className="rounded-3xl border border-[#0c302e]/12 bg-[#f7ecd3]/80 p-6 shadow-[0_14px_38px_rgba(48,42,26,0.055)] sm:p-7">
                     <div className="mb-6 flex items-center justify-between">
                       <h3 className="text-lg font-semibold tracking-tight text-[#143a35]">{title}</h3>

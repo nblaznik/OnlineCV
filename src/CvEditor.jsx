@@ -17,6 +17,8 @@ const SECTION_LABELS = {
   soft_eng: "Software engineering",
   experimental: "Experimental",
   other: "Other",
+  teaching: "Teaching & supervision",
+  outreach: "Talks & outreach",
   poster: "Posters & conferences",
   extracurricular: "Extracurricular",
 };
